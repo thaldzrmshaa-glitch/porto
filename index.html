@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="id">
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portofolio | Thalita</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        box-sizing: border-box;
+        font-family: "Poppins", sans-serif;
+        scroll-behavior: smooth;
+        .contact-link {
+  text-decoration: none;
+  color: #1e293b;
+  font-weight: 500;
+  transition: 0.3s ease;
+  .divider {
+  width: 80%;
+  height: 2px;
+  margin: 60px auto;
+  background: linear-gradient(to right, transparent, #2563eb, transparent);
+  opacity: 0.5;
+}
+
+}
+
+.contact-link:hover {
+  color: #2563eb;
+}
+
+      }
+
+      body {
+        background: #f8fafc;
+        color: #1e293b;
+      }
+
+      header {
+        background: #0f172a;
+        color: white;
+        padding: 20px 10%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: sticky;
+        top: 0;
+      }
+
+      nav a {
+        color: white;
+        text-decoration: none;
+        margin-left: 20px;
+        font-size: 14px;
+        transition: 0.3s;
+      }
+
+      nav a:hover {
+        color: #38bdf8;
+      }
+
+      section {
+        padding: 100px 10%;
+      }
+
+      h3 {
+        text-align: center;
+        margin-bottom: 50px;
+        font-size: 28px;
+      }
+
+      .hero {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+      }
+
+      .hero-text {
+        max-width: 500px;
+      }
+
+      .hero-text h2 {
+        font-size: 38px;
+        margin-bottom: 15px;
+      }
+
+      .hero-text span {
+        color: #2563eb;
+      }
+
+      .btn {
+        display: inline-block;
+        margin-top: 40px;
+        padding: 12px 28px;
+        background: #2563eb;
+        color: white;
+        text-decoration: none;
+        border-radius: 8px;
+        transition: 0.3s ease;
+        box-shadow: 0 10px 20px rgba(37, 99, 235, 0.25);
+      }
+
+      .btn:hover {
+        background: #1d4ed8;
+        transform: translateY(-3px);
+        box-shadow: 0 15px 25px rgba(37, 99, 235, 0.35);
+      }
+
+   .btn-cv {
+  display: block;
+  width: fit-content;
+  margin: 0 auto 40px auto;
+  padding: 14px 35px;
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  color: white;
+  text-decoration: none;
+  border-radius: 50px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  box-shadow: 0 10px 25px rgba(37, 99, 235, 0.3);
+}
+
+.btn-cv:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 30px rgba(37, 99, 235, 0.4);
+}
+
+
+      .hero img {
+        width: 250px;
+        height: 250px;
+        object-fit: cover;
+        border-radius: 50%;
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 30px;
+      }
+
+      .card {
+        background: white;
+        border-radius: 15px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+        transition: 0.3s;
+        overflow: hidden;
+      }
+
+      .card:hover {
+        transform: translateY(-6px);
+      }
+
+      .project-img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+      }
+
+      .card-content {
+        padding: 25px;
+      }
+
+      .alt-bg {
+        background: #eef2ff;
+      }
+
+      .skill {
+        margin-bottom: 25px;
+      }
+
+      .skill-bar {
+        height: 8px;
+        background: #e2e8f0;
+        border-radius: 10px;
+        overflow: hidden;
+        margin-top: 5px;
+      }
+
+      .skill-bar span {
+        display: block;
+        height: 100%;
+        background: #2563eb;
+      }
+
+      .exp-gallery {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 15px;
+        margin-top: 20px;
+      }
+
+      .exp-gallery img {
+        width: 100%;
+        border-radius: 12px;
+        object-fit: cover;
+      }
+
+      .contact-box {
+        text-align: center;
+        font-size: 16px;
+      }
+
+      .contact-box p {
+        margin: 10px 0;
+      }
+
+      .contact-box i {
+        margin-right: 8px;
+        color: #2563eb;
+      }
+.divider {
+  width: 50%;
+  height: 5px;
+  margin: 100px auto;
+  background-color: #2563eb;
+  border-radius: 10px;
+}
+
+      footer {
+        text-align: center;
+        padding: 30px;
+        background: #0f172a;
+        color: white;
+      }
+
+      @media (max-width: 768px) {
+        .hero {
+          text-align: center;
+        }
+        .hero img {
+          margin-top: 30px;
+        }
+      }
+      .divider {
+  width: 70%;
+  height: 2px;
+  margin: 80px auto;
+  background-color: #2563eb;
+  opacity: 0.3;
+}
+
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <h1>Portofolio</h1>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-text">
+        <h2>Hi, I'm <span>Thalita Dzarro Rumaisha Amiroh</span></h2>
+        <p>
+          SMK Telkom Sidoarjo – Teknik Jaringan Akses Telekomunikasi<br />
+          Internet of Things Enthusiast
+      </div>
+      <img src="foto aca waru.jpeg" alt="Foto Thalita" />
+    </section>
+</section>    
+
+<div class="divider"></div>
+
+<section id="about">
+      <h3>About Me</h3>
+      <a href="CV_THALITA DZARRO_2026.docx.pdf" download class="btn-cv">
+        Download CV
+      </a>
+      <p style="text-align: center; max-width: 750px; margin: auto">
+        Saya adalah siswi jurusan Teknik Jaringan Akses Telekomunikasi yang memiliki minat di bidang jaringan dan teknologi. Saya senang mempelajari hal-hal baru dan tertarik memahami bagaimana sistem bekerja dari dasar hingga bisa digunakan. Saya termasuk pribadi yang tekun, bertanggung jawab. Saya memiliki hobi mendaki gunung dan juga olahraga lari
+      </p>
+    </section>
+
+    <section id="projects" class="alt-bg">
+      <h3>My Projects</h3>
+      <div class="grid">
+        <div class="card">
+          <img src="project akhir pkl.jpg" class="project-img" />
+          <div class="card-content">
+            <h4>Project PKL Sistem Palang Parkir Otomatis</h4>
+            <p>
+              Sistem berbasis mikrokontroler dan RFID untuk kontrol akses
+              kendaraan dengan mekanisme servo otomatis.
+            </p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="smartbin jeje.jpeg" class="project-img" />
+          <div class="card-content">
+            <h4>Project DTP Smart Bin</h4>
+            <p>Tong sampah otomatis menggunakan sensor dan servo.</p>
+          </div>
+        </div>
+
+                <div class="card">
+          <img src="dimsum kewirausahaan.jpeg" class="project-img" />
+          <div class="card-content">
+            <h4>Project Kewirausahaan</h4>
+            <p>Mengembangkan proyek kewirausahaan berupa produksi dan pemasaran dimsum serta pembuatan berbagai desain kreatif.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="Gloair iot.jpeg" class="project-img" />
+          <div class="card-content">
+            <h4>Project DTP Gloair</h4>
+            <p>
+              Perangkat air purifier untuk menyaring udara secara otomatis
+              melalui aplikasi mobile.
+            </p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="foto syc 2023.jpeg" class="project-img" />
+          <div class="card-content">
+            <h4>Skomda Youth Colaboration</h4>
+            <p>
+              Bersosialisasi ke smp lain untuk mengenalkan Skomda
+            </p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="traffic lights 2024.jpg" class="project-img" />
+          <div class="card-content">
+            <h4>Project DTP Arduino Traffic lights</h4>
+            <p>
+              Rekayasa lampu merah sederhana dari motherboard dan lampu led.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="skills">
+      <h3>My Skills</h3>
+      <div class="skill">
+        IoT Development
+        <div class="skill-bar"><span style="width: 75%"></span></div>
+      </div>
+      <div class="skill">
+        Networking Installation
+        <div class="skill-bar"><span style="width: 60%"></span></div>
+      </div>
+      <div class="skill">
+        Problem Solving
+        <div class="skill-bar"><span style="width: 60%"></span></div>
+      </div>
+       <div class="skill">
+        English Language
+        <div class="skill-bar"><span style="width: 75%"></span></div>
+         </div>
+         <div class="skill">
+        Terbiasa menggunakan marketplace
+        <div class="skill-bar"><span style="width: 75%"></span></div>
+    </section>
+<section id="tools" class="alt-bg">
+  <h3>Tools & Technologies</h3>
+
+  <div class="grid">
+
+    <div class="card">
+      <div class="card-content">
+        <h4>Arduino IDE</h4>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-content">
+        <h4>ESP32</h4>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-content">
+        <h4>Microsoft Office</h4>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-content">
+        <h4>Word</h4>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-content">
+        <h4>Mikrokontroler</h4>
+      </div>
+
+    </div>
+  <div class="card">
+      <div class="card-content">
+        <h4>Sisco Packet Traser</h4>
+      </div>
+    </div>
+  </div>
+</section>
+
+</section>
+    <section id="experience" class="alt-bg">
+      <h3>Experience</h3>
+      <div class="card">
+        <h4>PKL – Java Creatiox (2025)</h4>
+        <p>
+          Selama magang saya terlibat dalam instalasi dan pemeliharaan jaringan
+          internet serta perangkat pendukungnya. Saya mendapatkan pengalaman
+          langsung di lapangan dan belajar memahami alur kerja teknisi
+          profesional.
+        </p>
+        <div class="exp-gallery">
+          <img src="foto magangs.jpeg" alt="Dokumentasi Magang" />
+          <img src="foto internshipss.jpeg" alt="Dokumentasi Magang" />
+        </div>
+      </div>
+    </section>
+    <section id="contact">
+      <h3>Contact Me</h3>
+      <div class="contact-box">
+    <p>
+  <i class="fa-brands fa-instagram"></i> 
+  <a href="https://instagram.com/thaldzrmshaa" target="_blank" class="contact-link">
+    @thaldzrmshaa
+  </a>
+</p>
+
+        <p><i class="fa-solid fa-phone"></i> +62 851-2987-0931</p>
+
+        <p><i class="fa-solid fa-location-dot"></i> Sidoarjo, Indonesia</p>
+
+
+      </div>
+    </section>
+
+    <footer>© 2026 Asha. All rights reserved.</footer>
+  </body>
+</html>
